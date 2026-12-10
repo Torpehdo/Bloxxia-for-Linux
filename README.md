@@ -18,7 +18,7 @@ Before running the scripts, make sure you have the following dependencies instal
 ### Install
 Open a terminal *(Do not run as `root`/`sudo`.)* and run:
 
-    bash <(curl -s https://raw.githubusercontent.com/Torpehdo/Bloxxia-for-Linux/main/BloxxiaPlayerInstall.sh)
+    bash <(curl -s https://raw.githubusercontent.com/bloxxia/Bloxxia-for-Linux/main/BloxxiaPlayerInstall.sh)
 
 ### Uninstall
 To remove Bloxxia Player, run the uninstaller from your application menu or run `bloxxia-uninstall` *(Do not run as `root`/`sudo`.)* in your terminal.
@@ -30,7 +30,10 @@ To remove Bloxxia Player, run the uninstaller from your application menu or run 
 ### Install
 Open a terminal *(Do not run as `root`/`sudo`.)* and run:
 
-    bash <(curl -s https://raw.githubusercontent.com/Torpehdo/Bloxxia-for-Linux/main/BloxxiaStudioInstall.sh)
+    bash <(curl -s https://raw.githubusercontent.com/bloxxia/Bloxxia-for-Linux/main/BloxxiaStudioInstall.sh)
 
 ### Uninstall
 To remove Bloxxia Studio, run the uninstaller from your application menu or run `bloxxiastudio-uninstall` *(Do not run as `root`/`sudo`.)* in your terminal.
+
+### Credits
+All credits goes to @herpailurus on discord for making this.
