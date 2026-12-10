@@ -1,1 +1,36 @@
-# Bloxxia-for-Linux
+# Bloxxia for Linux
+
+Scripts to easily install and uninstall **Bloxxia Player** and **Bloxxia Studio** on Linux directly via terminal.
+
+---
+
+## Requirements
+Before running the scripts, make sure you have the following dependencies installed:
+* **Wine** (`wine`)
+* **cURL** (`curl`)
+* **p7zip** (`p7zip-full` / `p7zip`) — *Required for Bloxxia Studio*
+* **ImageMagick** (`imagemagick`) or **Python 3 + Pillow** (`python3-pil`) — *Optional, used to resize the Studio icon*
+
+---
+
+## Bloxxia Player
+
+### Install
+Open a terminal *(Do not run as `root`/`sudo`.)* and run:
+
+    bash <(curl -s https://raw.githubusercontent.com/Torpehdo/Bloxxia-for-Linux/main/BloxxiaPlayerInstall.sh)
+
+### Uninstall
+To remove Bloxxia Player, run the uninstaller from your application menu or run `bloxxia-uninstall` *(Do not run as `root`/`sudo`.)* in your terminal.
+
+---
+
+## Bloxxia Studio
+
+### Install
+Open a terminal *(Do not run as `root`/`sudo`.)* and run:
+
+    bash <(curl -s https://raw.githubusercontent.com/Torpehdo/Bloxxia-for-Linux/main/BloxxiaStudioInstall.sh)
+
+### Uninstall
+To remove Bloxxia Studio, run the uninstaller from your application menu or run `bloxxiastudio-uninstall` *(Do not run as `root`/`sudo`.)* in your terminal.
