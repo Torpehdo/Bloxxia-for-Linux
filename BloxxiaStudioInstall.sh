@@ -140,6 +140,6 @@ EOF
 
 update-desktop-database "$HOME/.local/share/applications" 2>/dev/null || true
 
-echo "Done!"
+sleep 15 && echo "Done!"
 echo "To open Studio, run 'bloxxiastudio' in your terminal or open 'Bloxxia Studio' from your Desktop / application menu."
 echo "To uninstall, run 'bloxxiastudio-uninstall' in your terminal or select 'Uninstall Bloxxia Studio' in your application menu."
