@@ -1,4 +1,7 @@
 #!/bin/bash
+# Copyright (c) 2026 Torpehdo
+# Licensed under the BSD 3-Clause License. See LICENSE file in the project root. https://github.com/Bloxxia/Bloxxia-for-Linux
+
 set -e
 
 export WINEPREFIX="$HOME/.bloxxiawine"
@@ -101,5 +104,5 @@ EOF
 
 update-desktop-database "$HOME/.local/share/applications" 2>/dev/null || true
 
-echo "Done!"
+sleep 15 && echo "Done!"
 echo "To uninstall, run 'bloxxia-uninstall' in your terminal or select 'Uninstall Bloxxia' in your application menu."
