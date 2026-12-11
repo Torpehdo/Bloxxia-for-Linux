@@ -1,6 +1,6 @@
 #!/bin/bash
 # Copyright (c) 2026 Torpehdo
-# Licensed under the BSD 3-Clause License. See LICENSE file in the project root.
+# Licensed under the BSD 3-Clause License. See LICENSE file in the project root. https://github.com/Bloxxia/Bloxxia-for-Linux
 
 set -e
 
