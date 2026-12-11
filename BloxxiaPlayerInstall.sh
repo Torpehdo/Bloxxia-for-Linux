@@ -104,5 +104,5 @@ EOF
 
 update-desktop-database "$HOME/.local/share/applications" 2>/dev/null || true
 
-echo "Done!"
+sleep 15 && echo "Done!"
 echo "To uninstall, run 'bloxxia-uninstall' in your terminal or select 'Uninstall Bloxxia' in your application menu."
