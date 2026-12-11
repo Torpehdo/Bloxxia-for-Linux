@@ -1,4 +1,7 @@
 #!/bin/bash
+# Copyright (c) 2026 Torpehdo
+# Licensed under the BSD 3-Clause License. See LICENSE file in the project root. https://github.com/Bloxxia/Bloxxia-for-Linux
+
 set -e
 
 if ! command -v 7z >/dev/null 2>&1; then
@@ -137,6 +140,6 @@ EOF
 
 update-desktop-database "$HOME/.local/share/applications" 2>/dev/null || true
 
-echo "Done!"
+sleep 15 && echo "Done!"
 echo "To open Studio, run 'bloxxiastudio' in your terminal or open 'Bloxxia Studio' from your Desktop / application menu."
 echo "To uninstall, run 'bloxxiastudio-uninstall' in your terminal or select 'Uninstall Bloxxia Studio' in your application menu."
