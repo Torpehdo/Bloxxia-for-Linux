@@ -1,8 +1,3 @@
-> [!IMPORTANT]
-> **Looking for the latest updates?** Use [Bloxxia's official fork](https://github.com/Bloxxia/Bloxxia-for-Linux).
-
----
-
 # Bloxxia for Linux
 
 Scripts to easily install and uninstall **Bloxxia Player** and **Bloxxia Studio** on Linux directly via terminal.
