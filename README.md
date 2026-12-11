@@ -16,7 +16,7 @@ Before running the scripts, make sure you have the following dependencies instal
 ## Bloxxia Player
 
 ### Install
-Download [BloxxiaPlayerInstall.sh](BloxxiaPlayerInstall.sh).
+Download [BloxxiaPlayerInstall.sh](BloxxiaPlayerInstall.sh).  
 Open a terminal *(Do not run as `root`/`sudo`.)* and run:
 ```bash
 chmod +x BloxxiaPlayerInstall.sh
@@ -31,6 +31,7 @@ To remove Bloxxia Player, run the uninstaller from your application menu or run 
 ## Bloxxia Studio
 
 ### Install
+Download [BloxxiaStudioInstall.sh](BloxxiaStudioInstall.sh)  
 Open a terminal *(Do not run as `root`/`sudo`.)* and run:
 ```bash
 chmod +x BloxxiaStudioInstall.sh
