@@ -21,7 +21,7 @@ if [ ! -d "$HOME/.bloxxiawine" ]; then
     echo "Removing host filesystem access..."
     rm -f "$HOME/.bloxxiawine/dosdevices/z:"
 
-    for dir in "Desktop" "Documents" "Downloads" "Music" "Pictures" "Videos"; do
+    for dir in "Desktop" "Documents" "Downloads" "Music" "Pictures" "Videos" "Templates"; do
         TARGET_DIR="$HOME/.bloxxiawine/drive_c/users/$USER/$dir"
         if [ -L "$TARGET_DIR" ]; then
             rm -f "$TARGET_DIR"
