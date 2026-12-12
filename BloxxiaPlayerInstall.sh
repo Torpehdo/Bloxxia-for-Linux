@@ -84,6 +84,7 @@ if [ ! -f "$HOME/.bloxxiawine/drive_c/users/$USER/Documents/2021Studio.7z" ] && 
     rm -rf "$HOME/.bloxxiawine"
 else
     rm -f "$HOME/.bloxxiawine/drive_c/users/$USER/Documents/BloxxiaLauncher.exe"
+    rm -rf "$HOME/.bloxxiawine/drive_c/users/$USER/AppData/Local/Bloxxia/Versions/version-0c3267b615c8092d
 fi
 
 rm -f "$HOME/.local/bin/bloxxia-uninstall"
