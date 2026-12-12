@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> **Looking for the official repository?** Use [Bloxxia's official fork](https://github.com).
+> **Looking for the official repository?** Use [Bloxxia's official fork](https://github.com/bloxxia/Bloxxia-for-Linux).
 
 # Bloxxia for Linux
 
